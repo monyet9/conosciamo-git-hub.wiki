@@ -1,2 +1,2 @@
 [[installation]]
- -[[Installation#contribute]]
+     - [[Installation#contribute]]
