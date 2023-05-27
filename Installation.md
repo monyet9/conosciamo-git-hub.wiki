@@ -1,8 +1,4 @@
 Questa è la guida per l'installazione di conoscenza-git-hub
-
-# INSTALLAZIONE GIT HUB
-
-
 ## CONTRIBUTI 
 per in contributi andare alla pagina [[Contributing]] guide.
 
